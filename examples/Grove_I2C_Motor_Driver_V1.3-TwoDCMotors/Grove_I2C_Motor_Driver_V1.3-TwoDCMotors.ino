@@ -5,8 +5,10 @@
 #include "Grove_I2C_Motor_Driver.h"
 
 // I2C-Adressen der beiden Motortreiber
-#define I2C_ADDRESS_1 0x0f  // Standard-Adresse (alle Jumper offen)
-#define I2C_ADDRESS_2 0x0e  // zweite Adresse (A0 gebrückt)
+// Standard-Adresse (alle Jumper offen)
+#define I2C_ADDRESS_1 0x0f
+// zweite Adresse (A0 gebrückt)
+#define I2C_ADDRESS_2 0x0e
 
 // Die Bibliothek stellt eine globale Instanz "Motor" bereit.
 // Für den zweiten Motortreiber legen wir eine eigene Instanz an.
