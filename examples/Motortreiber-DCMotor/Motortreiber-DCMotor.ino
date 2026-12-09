@@ -18,7 +18,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_I2C_Motor_Driver_V1.3-DCMotor.ino");
+    Serial.println("Motortreiber-DCMotor.ino");
 
     // verbinde mit dem Motortreiber
     Motor.begin(treiberAdresse);

@@ -18,7 +18,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_I2C_Motor_Driver_V1.3-StepperMotor.ino");
+    Serial.println("Motortreiber-StepperMotor.ino");
 
     // verbinde mit dem Motortreiber
     Motor.begin(treiberAdresse);
