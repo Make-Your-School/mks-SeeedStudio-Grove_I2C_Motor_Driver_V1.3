@@ -1,5 +1,6 @@
 // Beispiel um zwei DC-Motoren mit dem Motortreiber zu steuern.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3
 
 #include <Grove_I2C_Motor_Driver.h>
 
